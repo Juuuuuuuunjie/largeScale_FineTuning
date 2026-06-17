@@ -7,3 +7,5 @@
 * token embedding flatten还是平均，平均会不会欠拟合
 
 * 平均token embedding后，用单层还是多层MLP
+
+* 不同checkpoint性能怎么改变

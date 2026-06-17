@@ -87,8 +87,8 @@ class TrainConfig:
 
     print_every: int = 5
 
-    # save_path: str = "/mnt/tos/LargeScaleScalingLawResults/checkpoints/pretrain_checkpoint.pt"
-    vis_dir: str = "/mnt/tos/LargeScaleScalingLawResults/results/outputs/reconstruction_train"
+
+    vis_dir: str = "/mnt/tos/LargeScalePretrainResults/results/outputs/reconstruction_train"
 
 
 
@@ -124,7 +124,7 @@ class FinetuneConfig:
     print_every: int = 5
 
     pretrained_ckpt_path: str = "/mnt/tos/LargeScaleScalingLawResults/LargeScaleScalingLawResults/checkpoints/pretrain_checkpoint_data010_epoch1.pt"
-    save_path: str = "/mnt/tos/LargeScaleScalingLawResults/LargeScaleScalingLawResults/ADHD_cls_results/downstream_finetune.pt"
+    save_path: str = "/mnt/tos/LargeScalePretrainResults/LargeScalePretrainResults/ADHD_cls_results/downstream_finetune.pt"
 
     pretrained_ckpt_list: list = field(default_factory=lambda: [
         {
@@ -134,7 +134,7 @@ class FinetuneConfig:
         },
     ])
 
-    scaling_result_csv: str = "/mnt/tos/LargeScaleScalingLawResults/LargeScaleScalingLawResults/results/downstream_normal_results.csv"
+    scaling_result_csv: str = "/mnt/tos/LargeScalePretrainResults/LargeScalePretrainResults/results/downstream_normal_results.csv"
 
     num_classes: int = 2
 
